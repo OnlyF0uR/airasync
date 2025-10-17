@@ -1,0 +1,9 @@
+[package]
+name = "robotwo"
+edition = "2024"
+version.workspace = true
+publish = false
+
+[dependencies]
+airasync = { workspace = true }
+airasync-program = { workspace = true }

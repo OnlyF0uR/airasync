@@ -1,0 +1,3 @@
+# AiraSync
+
+Protocol for communication between instances of AI actors. Each actor operates as an decentralised node. Actors can share contains a set of programs that can be executed independently (For instance robo1 asking the name of robo2 by calling robo2 to activate a share_name program). Additionally compute programs can be defined which can be shared among the interconnected decentralised actors. As long as it is within predefined boundaries. For communication a form of wireless communication has to be chosen.

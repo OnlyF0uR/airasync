@@ -1,0 +1,35 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/airasync",
+    "crates/airasync-compute",
+    "crates/airasync-network",
+    "crates/airasync-program",
+    "robotwo"
+]
+
+[workspace.package]
+version = "1.0.0"
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = 'abort'
+
+[profile.release-dbgsym]
+inherits = "release"
+split-debuginfo = 'off'
+strip = 'none'
+panic = 'abort'
+
+[profile.bench]
+strip = 'none'
+
+[workspace.dependencies]
+heapless = "0.9.1"
+embedded-hal = "1.0.0"
+airasync = { path = "crates/airasync" }
+airasync-compute = { path = "crates/airasync-compute" }
+airasync-network = { path = "crates/airasync-network" }
+airasync-program = { path = "crates/airasync-program" }

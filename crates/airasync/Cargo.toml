@@ -1,0 +1,11 @@
+[package]
+name = "airasync"
+version.workspace = true
+edition = "2021"
+publish = false
+
+[dependencies]
+heapless.workspace = true
+airasync-compute.workspace = true
+airasync-network.workspace = true
+airasync-program.workspace = true
